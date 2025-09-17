@@ -1,0 +1,156 @@
+/* === Cart Page Layout === */
+.cart-page {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  background: #f8f9fa;
+  min-height: 100vh;
+}
+
+.cart-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr; /* Left = 2x width, Right = 1x width */
+  gap: 20px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* === Left Side: Cart Items === */
+.cart-items-wrapper {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.cart-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.cart-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+}
+
+.cart-item-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 8px;
+  object-fit: cover;
+  margin-right: 15px;
+}
+
+.cart-item-info {
+  flex: 1;
+}
+
+.cart-buttons button {
+  margin: 0 3px;
+  padding: 5px 8px;
+  border: none;
+  border-radius: 5px;
+  background: #007bff;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.cart-buttons button:hover {
+  background: #0056b3;
+}
+
+/* === Right Side: Summary, Coupon, Payment === */
+.cart-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Coupon Section */
+.coupon-section input {
+  padding: 8px;
+  width: 70%;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-right: 5px;
+}
+
+.coupon-section button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  background: #28a745;
+  color: #fff;
+  cursor: pointer;
+}
+
+.coupon-message {
+  margin-top: 8px;
+  color: #28a745;
+  font-size: 14px;
+}
+
+/* Totals Section */
+.totals {
+  text-align: right;
+  font-size: 16px;
+}
+
+.totals h2 {
+  color: #007bff;
+  margin-top: 5px;
+}
+
+/* Payment Section */
+.payment-options {
+  display: flex;
+  gap: 10px;
+}
+
+.qr-section, .upi-section {
+  text-align: center;
+}
+
+/* Checkout Button */
+.checkout-btn {
+  padding: 12px;
+  background: #ff5722;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.checkout-btn:hover {
+  background: #e64a19;
+}
+
+/* === Responsive Layout === */
+@media (max-width: 768px) {
+  .cart-container {
+    grid-template-columns: 1fr; /* Stack for smaller screens */
+  }
+
+  .totals {
+    text-align: left;
+  }
+}

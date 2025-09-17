@@ -1,0 +1,180 @@
+/* ===========================
+   Fonts & Global Reset
+=========================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap');
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', 'Roboto', sans-serif;
+  background: #f4f6fa; /* light pastel background */
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  overscroll-behavior: none;
+}
+
+/* ===========================
+   Navbar
+=========================== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 16px 32px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  border-bottom: 2px solid #ff6b3c;
+  border-radius: 0 0 12px 12px;
+}
+
+.site-logo {
+  font-family: 'Poppins', sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: #ff6b3c;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+.link-btn {
+  padding: 8px 16px;
+  color: #555;
+  font-weight: 500;
+  font-size: 15px;
+  text-decoration: none;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.link-btn:hover {
+  background: rgba(255, 107, 60, 0.1);
+  color: #ff6b3c;
+  border-color: #ff6b3c;
+}
+
+.link-btn.active {
+  background: #ff6b3c;
+  color: white;
+  font-weight: 600;
+  box-shadow: 0 4px 10px rgba(255, 107, 60, 0.25);
+}
+
+/* ===========================
+   Main Content
+=========================== */
+.main-content {
+  flex: 1;
+  padding: 36px 6%;
+  background: #f4f6fa;
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* ===========================
+   Footer
+=========================== */
+.footer {
+  text-align: center;
+  padding: 24px;
+  background: #e0e7f1;
+  border-top: 2px solid #ff6b3c;
+  font-size: 14px;
+  color: #555;
+  margin-top: 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===========================
+   Buttons (Zepto Style)
+=========================== */
+.btn {
+  border: none;
+  padding: 10px 18px;
+  border-radius: 14px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.25s ease;
+  margin: 5px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.btn-increase {
+  background: #00c853;
+  color: #fff;
+}
+.btn-increase:hover { background: #00b14f; }
+
+.btn-decrease {
+  background: #607d8b;
+  color: #fff;
+}
+.btn-decrease:hover { background: #455a64; }
+
+.btn-remove {
+  background: #ff3d00;
+  color: #fff;
+}
+.btn-remove:hover { background: #e53900; }
+
+/* ===========================
+   Product Cards (Zepto-Like)
+=========================== */
+.card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 22px;
+  margin: 20px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  border: 1px solid #e2e8f0;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+/* ===========================
+   Responsive
+=========================== */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 14px 20px;
+  }
+
+  .nav-links {
+    gap: 14px;
+    margin-top: 10px;
+  }
+
+  .main-content {
+    padding: 24px 5%;
+  }
+
+  .card {
+    margin: 16px 0;
+  }
+}
