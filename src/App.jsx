@@ -1,5 +1,5 @@
-import { BrowserRouter, NavLink, Route, Routes } from "react-router-dom";
 import React from "react";
+import { BrowserRouter, NavLink, Route, Routes } from "react-router-dom";
 import { useSelector } from "react-redux";
 
 import "./App.css";
@@ -15,9 +15,10 @@ import Login from "./Login";
 import Cart from "./Cart";
 import Orders from "./Orders";
 import Aboutus from "./Aboutus";
-import Contactus from "./Contactus";
 import Notfound from "./Notfound";
 import Categories from "./Categories";
+import ContactUs from "./contactus";
+
 
 function App() {
   const cartItems = useSelector((state) => state.cart);
@@ -25,9 +26,7 @@ function App() {
 
   return (
     <BrowserRouter>
-      {/* =====================
-          Navbar
-      ===================== */}
+      {/* Navbar */}
       <header className="navbar">
         <div className="logo-area">
           <h2 className="site-logo">MyStore 🛒</h2>
@@ -45,12 +44,11 @@ function App() {
           <NavLink to="/Orders" className="link-btn">Orders</NavLink>
           <NavLink to="/Aboutus" className="link-btn">About Us</NavLink>
           <NavLink to="/Contactus" className="link-btn">Contact Us</NavLink>
+          
         </nav>
       </header>
 
-      {/* =====================
-          Page Content
-      ===================== */}
+      {/* Page Content */}
       <main className="main-content">
         <Routes>
           <Route path="/" element={<Home />} />
@@ -64,14 +62,13 @@ function App() {
           <Route path="/Cart" element={<Cart />} />
           <Route path="/Orders" element={<Orders />} />
           <Route path="/Aboutus" element={<Aboutus />} />
-          <Route path="/Contactus" element={<Contactus />} />
+          <Route path="/Contactus" element={<ContactUs />} />
+          
           <Route path="/*" element={<Notfound />} />
         </Routes>
       </main>
 
-      {/* =====================
-          Footer
-      ===================== */}
+      {/* Footer */}
       <footer className="footer">
         <p>© {new Date().getFullYear()} MyStore. All rights reserved.</p>
       </footer>
