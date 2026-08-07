@@ -9,25 +9,25 @@ const Categories = () => {
     {
       name: "Veg",
       description: "Fresh vegetables straight from the farm.",
-      image: "/images/carrot.jpeg",
+      image: "/images/veg.jpeg",
       path: "/Veg",
     },
     {
       name: "Non-Veg",
       description: "High-quality meat and seafood delivered fresh.",
-      image: "/images/chicken.jpeg",
+      image: "/images/nonveg.jpeg",
       path: "/NonVeg",
     },
     {
       name: "Chocolates",
       description: "Delicious chocolates and sweet treats.",
-      image: "/images/dairymilk.jpeg",
+      image: "/images/chocalates.jpeg",
       path: "/Chocolate",
     },
     {
       name: "Milk Products",
       description: "Fresh milk, cheese, butter, and more.",
-      image: "/images/butterscotch.jpeg",
+      image: "/images/milkshakes.jpeg",
       path: "/Milk",
     },
   ];

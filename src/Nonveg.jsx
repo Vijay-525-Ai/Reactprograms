@@ -11,7 +11,7 @@ function Nonveg() {
 
   // ✅ Pagination
   const [currentPage, setCurrentPage] = useState(1);
-  const itemsPerPage = 8;
+  const itemsPerPage = 10;
 
   const totalPages = Math.ceil(NonvegItems.length / itemsPerPage);
   const startIndex = (currentPage - 1) * itemsPerPage;
